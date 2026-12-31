@@ -1,0 +1,29 @@
+[
+  {
+    "booking_id": "54",
+    "customer_id": "54",
+    "bike_id": "12345",
+    "start_time": "2026-12-23 10:00",
+    "hours": 2.0,
+    "charge": 2468.0,
+    "status": "Completed"
+  },
+  {
+    "booking_id": "644",
+    "customer_id": "54",
+    "bike_id": "3",
+    "start_time": "2026-12-23 10:00",
+    "hours": 2.0,
+    "charge": 4078.0,
+    "status": "Completed"
+  },
+  {
+    "booking_id": "4378",
+    "customer_id": "62",
+    "bike_id": "5",
+    "start_time": "2026-12-23 10:00",
+    "hours": 2.0,
+    "charge": 9344.0,
+    "status": "Active"
+  }
+]

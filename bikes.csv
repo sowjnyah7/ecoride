@@ -1,0 +1,8 @@
+bike_id,model,type,price,status
+12345,abc,bike2,123456.0,Available
+23456,a,bike,1234.0,Available
+1,a,bike,1000.0,Available
+2,b,bike,1000.0,Available
+3,c,bike,2039.0,Available
+4,d,bike,4563.0,Available
+5,e,Bike,4672.0,Rented
